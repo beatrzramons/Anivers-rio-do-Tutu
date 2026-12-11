@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feliz aniversário, Arthur</title>
+  <meta name="description" content="Dia de jogo: 15 de dezembro. Feliz aniversário, Arthur." />
+  <meta name="theme-color" content="#0b1226" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f4f1ea'/%3E%3Crect x='0' y='11' width='32' height='4' fill='%23c8243a'/%3E%3Crect x='0' y='17' width='32' height='4' fill='%2316161b'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;800;900&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ HERO / PLACAR ============ -->
+  <header class="hero" id="topo">
+    <div class="floodlight floodlight--l" aria-hidden="true"></div>
+    <div class="floodlight floodlight--r" aria-hidden="true"></div>
+    <div class="hero__stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+
+    <div class="hero__copy">
+      <p class="kicker reveal">Dia de jogo &middot; <span data-fill="dataCurta">15.12</span></p>
+      <h1 class="hero__title">
+        <span class="line reveal" style="--d:.1s">Feliz</span>
+        <span class="line reveal" style="--d:.2s">aniversário,</span>
+        <span class="line line--name reveal" style="--d:.35s" data-fill="nome">Arthur</span>
+      </h1>
+      <p class="hero__sub reveal" style="--d:.5s">
+        <em>19 anos</em> em campo. Hoje o estádio inteiro canta pra você.
+      </p>
+      <a class="btn btn--ghost reveal" style="--d:.6s" href="#ingresso">Entrar no estádio
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m0 0l-6-6m6 6l6-6" /></svg>
+      </a>
+    </div>
+
+    <aside class="scoreboard reveal" style="--d:.3s" aria-label="Placar">
+      <div class="scoreboard__top">
+        <span>Estádio do Coração</span>
+        <span class="live"><i></i> ao vivo</span>
+      </div>
+      <div class="scoreboard__teams">
+        <div class="team">
+          <span class="team__name" data-fill="nomeUpper">ARTHUR</span>
+          <span class="led led--big" data-fill="idade">19</span>
+        </div>
+        <span class="led led--sep">:</span>
+        <div class="team">
+          <span class="team__name" data-fill="assinaturaUpper">BIBI</span>
+          <span class="led led--big led--blue" aria-label="infinito">
+            <svg class="infinity" viewBox="0 0 64 32" aria-hidden="true"><path d="M16 8c-5 0-8 4-8 8s3 8 8 8c8 0 16-16 24-16 5 0 8 4 8 8s-3 8-8 8c-8 0-16-16-24-16z"/></svg>
+          </span>
+        </div>
+      </div>
+      <div class="scoreboard__clock">
+        <span class="scoreboard__label" id="clockLabel">Faltam para o apito inicial</span>
+        <div class="countdown" id="countdown">
+          <div><span class="led" data-unit="d">00</span><small>dias</small></div>
+          <div><span class="led" data-unit="h">00</span><small>horas</small></div>
+          <div><span class="led" data-unit="m">00</span><small>min</small></div>
+          <div><span class="led" data-unit="s">00</span><small>seg</small></div>
+        </div>
+      </div>
+    </aside>
+  </header>
+
+  <!-- ============ INGRESSO ============ -->
+  <section class="section ticket-wrap" id="ingresso">
+    <div class="ticket reveal">
+      <div class="ticket__main">
+        <p class="ticket__eyebrow">Ingresso válido para 1 aniversariante</p>
+        <h2 class="ticket__match"><span data-fill="nome">Arthur</span> <b>×</b> <span><span data-fill="idade">19</span> anos</span></h2>
+        <dl class="ticket__grid">
+          <div><dt>Data</dt><dd data-fill="dataLonga">15 de dezembro</dd></div>
+          <div><dt>Setor</dt><dd>Meu coração</dd></div>
+          <div><dt>Portão</dt><dd>10</dd></div>
+          <div><dt>Assento</dt><dd>Do meu lado</dd></div>
+        </dl>
+        <p class="ticket__note">Entrada vitalícia. Não transferível. Válido com abraço.</p>
+      </div>
+      <div class="ticket__stub" aria-hidden="true">
+        <span class="ticket__stub-label">Nº</span>
+        <span class="ticket__stub-num">1512</span>
+        <div class="barcode"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ÁLBUM ============ -->
+  <section class="section album" id="album">
+    <div class="section__head">
+      <p class="kicker">Álbum oficial</p>
+      <h2 class="section__title">Figurinhas <em>da nossa história</em></h2>
+      <p class="section__lead">Coleção completa, edição limitada, só existe uma de cada.</p>
+    </div>
+    <div class="stickers" id="stickers"></div>
+  </section>
+
+  <!-- ============ ESCALAÇÃO ============ -->
+  <section class="section lineup" id="escalacao">
+    <div class="section__head">
+      <p class="kicker">Escalação</p>
+      <h2 class="section__title">11 motivos <em>titulares</em></h2>
+      <p class="section__lead">Toca em cada jogador pra ver por que eu te amo.</p>
+    </div>
+    <div class="lineup__grid">
+      <div class="pitch reveal" id="pitch" role="group" aria-label="Campo com 11 motivos">
+        <svg class="pitch__lines" viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true">
+          <rect x="3" y="3" width="94" height="134" />
+          <line x1="3" y1="70" x2="97" y2="70" />
+          <circle cx="50" cy="70" r="12" />
+          <rect x="24" y="3" width="52" height="20" />
+          <rect x="38" y="3" width="24" height="8" />
+          <rect x="24" y="117" width="52" height="20" />
+          <rect x="38" y="129" width="24" height="8" />
+        </svg>
+      </div>
+      <article class="reason" id="reason" aria-live="polite">
+        <span class="reason__num" id="reasonNum">10</span>
+        <p class="reason__pos" id="reasonPos">Camisa 10</p>
+        <p class="reason__text" id="reasonText"></p>
+        <div class="reason__dots" id="reasonDots" aria-hidden="true"></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CAMISA ============ -->
+  <section class="section jersey-sec" id="camisa">
+    <div class="jersey-sec__copy">
+      <p class="kicker">Camisa oficial</p>
+      <h2 class="section__title">Craque <em>da casa</em></h2>
+      <p class="section__lead">Tricolor no peito, azul de craque, e o seu nome nas costas. Toca na camisa pra virar.</p>
+    </div>
+    <button class="jersey" id="jersey" type="button" aria-label="Virar a camisa">
+      <div class="jersey__inner">
+        <svg class="jersey__face jersey__face--front" viewBox="0 0 300 320" aria-hidden="true">
+          <defs>
+            <clipPath id="shirtF"><path d="M92 18 L52 34 L8 78 L40 128 L68 112 L68 304 L232 304 L232 112 L260 128 L292 78 L248 34 L208 18 Q150 58 92 18 Z"/></clipPath>
+          </defs>
+          <g clip-path="url(#shirtF)">
+            <rect width="300" height="320" fill="#f4f1ea"/>
+            <rect y="122" width="300" height="24" fill="#c8243a"/>
+            <rect y="146" width="300" height="9" fill="#f4f1ea"/>
+            <rect y="155" width="300" height="24" fill="#16161b"/>
+            <polygon points="8,78 40,128 52,120.5 20,70.5" fill="#2f5fd0"/>
+            <polygon points="292,78 260,128 248,120.5 280,70.5" fill="#2f5fd0"/>
+            <rect y="292" width="300" height="12" fill="#2f5fd0"/>
+          </g>
+          <path d="M112 26 Q150 52 188 26" fill="none" stroke="#2f5fd0" stroke-width="7" stroke-linecap="round"/>
+          <path d="M92 18 L52 34 L8 78 L40 128 L68 112 L68 304 L232 304 L232 112 L260 128 L292 78 L248 34 L208 18 Q150 58 92 18 Z" fill="none" stroke="#16161b" stroke-opacity=".25" stroke-width="2"/>
+        </svg>
+        <svg class="jersey__face jersey__face--back" viewBox="0 0 300 320" aria-hidden="true">
+          <defs>
+            <clipPath id="shirtB"><path d="M92 18 L52 34 L8 78 L40 128 L68 112 L68 304 L232 304 L232 112 L260 128 L292 78 L248 34 L208 18 Q150 34 92 18 Z"/></clipPath>
+          </defs>
+          <g clip-path="url(#shirtB)">
+            <rect width="300" height="320" fill="#f4f1ea"/>
+            <rect y="292" width="300" height="12" fill="#2f5fd0"/>
+            <polygon points="8,78 40,128 52,120.5 20,70.5" fill="#2f5fd0"/>
+            <polygon points="292,78 260,128 248,120.5 280,70.5" fill="#2f5fd0"/>
+          </g>
+          <path d="M112 22 Q150 32 188 22" fill="none" stroke="#2f5fd0" stroke-width="6" stroke-linecap="round"/>
+          <text x="150" y="96" text-anchor="middle" class="jersey__name" data-fill-svg="nomeUpper">ARTHUR</text>
+          <text x="150" y="250" text-anchor="middle" class="jersey__number" data-fill-svg="idade">19</text>
+          <path d="M92 18 L52 34 L8 78 L40 128 L68 112 L68 304 L232 304 L232 112 L260 128 L292 78 L248 34 L208 18 Q150 34 92 18 Z" fill="none" stroke="#16161b" stroke-opacity=".25" stroke-width="2"/>
+        </svg>
+      </div>
+      <span class="jersey__hint">virar</span>
+    </button>
+  </section>
+
+  <!-- ============ CARTA ============ -->
+  <section class="section letter-sec" id="carta">
+    <article class="letter reveal">
+      <p class="letter__stamp">Recado do vestiário</p>
+      <div class="letter__body" id="letterBody"></div>
+      <p class="letter__sign">Com todo o meu amor, <span data-fill="assinatura">Bibi</span></p>
+    </article>
+  </section>
+
+  <!-- ============ GOL ============ -->
+  <section class="section goal" id="gol">
+    <div class="goal__net" aria-hidden="true"></div>
+    <p class="kicker">Último lance</p>
+    <h2 class="section__title">Pênalti <em>no fim do jogo</em></h2>
+    <p class="section__lead">Bola na marca. Só falta você bater.</p>
+    <button class="ball" id="ball" type="button" aria-label="Chutar a bola">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="46" fill="#f4f1ea" stroke="#16161b" stroke-width="3"/>
+        <polygon points="50,30 65,41 59,59 41,59 35,41" fill="#16161b"/>
+        <path d="M50 30 L50 6 M65 41 L88 33 M59 59 L73 80 M41 59 L27 80 M35 41 L12 33" stroke="#16161b" stroke-width="3" fill="none"/>
+        <polygon points="50,6 38,4 62,4" fill="#16161b"/>
+      </svg>
+    </button>
+    <p class="goal__cta">Toca na bola</p>
+  </section>
+
+  <div class="celebration" id="celebration" role="dialog" aria-modal="true" aria-labelledby="celebTitle" hidden>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <div class="celebration__inner">
+      <p class="celebration__goal" id="celebTitle">GOOOOL</p>
+      <p class="celebration__msg">do <span data-fill="nome">Arthur</span>! Parabéns pelos <span data-fill="idade">19</span>, meu craque.</p>
+      <p class="celebration__sign">Te amo. &mdash; <span data-fill="assinatura">Bibi</span></p>
+      <button class="btn" id="celebClose" type="button">Voltar pro jogo</button>
+    </div>
+  </div>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <figure>
+      <img id="lightboxImg" alt="" />
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+  </div>
+
+  <!-- ============ RÁDIO ============ -->
+  <div class="radio" id="radio">
+    <button class="radio__btn" id="radioBtn" type="button" aria-label="Tocar música">
+      <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="radio__info">
+      <span class="radio__label">Rádio da torcida</span>
+      <span class="radio__title" id="radioTitle">Trilha sonora em breve</span>
+    </div>
+    <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <audio id="audio" preload="none" loop></audio>
+  </div>
+
+  <footer class="footer">
+    <p>Feito com carinho pela <span data-fill="assinatura">Bibi</span> &middot; <span data-fill="dataCurta">15.12</span></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
