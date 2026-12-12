@@ -26,10 +26,10 @@ window.ANIVERSARIO = {
     { numero: 4, posicao: "Zagueiro", motivo: "Você me faz rir até quando o dia tá perdido." },
     { numero: 6, posicao: "Lateral", motivo: "O coração gigante e o caráter incrível que você mostra em cada atitude." },
     { numero: 5, posicao: "Volante", motivo: "Você lembra das pequenas coisas que eu conto." },
-    { numero: 8, posicao: "Meia", motivo: "Seu olhar quando acha que eu não tô vendo." },
+    { numero: 8, posicao: "Meia", motivo: "Seu olhar de quem já sabe que ganhou o jogo antes mesmo do apito inicial." },
     { numero: 7, posicao: "Meia", motivo: "Você torce por mim do jeito que torce pelo São Paulo: sem desistir nunca." },
     { numero: 11, posicao: "Ponta", motivo: "Seu sorriso ilumina mais o meu dia do que gol de título nos acréscimos." },
-    { numero: 10, posicao: "Camisa 10", motivo: "Você é o craque da minha vida. Dribla qualquer dia ruim meu, igual o Ney." },
+    { numero: 10, posicao: "Camisa 10", motivo: "Você é o craque da minha vida. Dribla qualquer dia ruim meu." },
     { numero: 9, posicao: "Centroavante", motivo: "Simplesmente por ser você. Gol garantido todo dia." },
   ],
 
